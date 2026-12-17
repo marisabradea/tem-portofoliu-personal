@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="author" content="Bradea Marisa">
+    <meta name="keywords"
+        content="arhitectură, design interior, proiectare arhitecturală, amenajări interioare, randări 3D, arhitectură contemporană, design modern, proiectare locuințe, consultanță arhitecturală, M. Marin Architecture & Design">
+    <meta name="description"
+        content="M. Marin Architecture & Design - servicii de arhitectură, design interior și randări 3D.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mihai Marin Arhitecture and Design</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        .titlu-elegant {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .navbar>.container-fluid {
+            display: flex;
+            flex-wrap: nowrap;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            white-space: normal;
+            min-width: 0;
+            margin-right: 0;
+            margin-bottom: 0;
+            font-size: inherit;
+            font-weight: normal;
+        }
+
+        .navbar-brand img {
+            flex-shrink: 0;
+        }
+
+        .navbar-brand span {
+            overflow-wrap: break-word;
+        }
+
+        .navbar-toggler {
+            flex-shrink: 0;
+            margin-left: auto;
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar>.container-fluid {
+                flex-wrap: wrap;
+            }
+
+            .navbar-brand {
+                flex: 0 1 auto;
+                max-width: calc(100% - 65px);
+            }
+
+            .navbar-toggler {
+                margin-left: auto;
+            }
+        }
+
+        .navbar-brand,
+        .nav-link {
+            color: rgb(49, 46, 42);
+        }
+
+        .nav-link:hover {
+            color: rgb(186, 174, 158);
+        }
+
+        .nav-link.active {
+            color: rgb(186, 174, 158);
+        }
+
+        .carousel-img {
+            height: 550px;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        @media (max-width: 575.98px) {
+            .carousel-img {
+                height: 380px;
+            }
+        }
+
+        .carousel-caption {
+            background-color: rgb(0, 0, 0, 0.5);
+        }
+
+        .despre-imagine {
+            min-height: 300px;
+            object-fit: cover;
+        }
+
+        .despre-text {
+            background-color: rgb(228, 222, 215);
+        }
+
+        .heading-line {
+            width: 65px;
+            height: 2px;
+            background-color: rgb(186, 174, 158);
+        }
+
+        .card-img-top {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .proces-card {
+            background-color: #F3F0E9;
+            border: 1px solid #D5C9B8;
+        }
+
+        .proces-numar {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 42px;
+            color: #A99C8A;
+        }
+
+        .footer-site {
+            background-color: #292A27;
+            color: #F3F0E9;
+        }
+
+        .footer-logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 32px;
+            letter-spacing: 3px;
+        }
+
+        .footer-subtitle {
+            font-size: 11px;
+            letter-spacing: 3px;
+            color: #D5C9B8;
+        }
+
+        .footer-heading {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+        }
+
+        .footer-text {
+            color: #C8C3BA;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .footer-text a {
+            color: #C8C3BA;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-text a:hover {
+            color: #F3F0E9;
+        }
+
+        .footer-line {
+            border-color: #77756E;
+            opacity: 0.5;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 42px;
+            height: 42px;
+            border: 1px solid #77756E;
+            border-radius: 50%;
+            color: #F3F0E9;
+            font-size: 18px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            background-color: #D5C9B8;
+            color: #292A27;
+            border-color: #D5C9B8;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+            <div class="container-fluid">
+                <h1 class="navbar-brand">
+                    <a class="nav-link d-flex align-items-center" href="index.html">
+                        <img src="logo.png" alt="Logo M. Marin Architecture & Design" width="35" height="35"
+                            class="me-2">
+                        <span>M. Marin Architecture & Design</span>
+                    </a>
+                </h1>
+
+                <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                    aria-label="Deschide meniul">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link active" href="#slider">Acasă</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#despre-mine">Despre mine</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#proiecte">Proiecte</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#servicii">Servicii</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#proces">Proces</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+
+        <!--slider-->
+        <div id="slider" class="carousel slide carousel-fade">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="carousel1.jpg"
+                        class="d-block w-100 carousel-img"
+                        alt="Imagine cu schițe, instrumente de scris și desenat, căsuță din lemn și laptop pe o masă">
+                    <div class="carousel-caption p-3">
+                        <h2>ARHITECTURĂ CONTEMPORANĂ</h2>
+                        <p>Design atemporal, echilibru perfect între estetică și funcționalitate.</p>
+                    </div>
+
+                </div>
+
+                <div class="carousel-item">
+                    <img src="carousel2.jpg" class="d-block w-100 carousel-img"
+                        alt="Imagine cu un design interior pentru un living open-space cu bucătărie și zonă de luat masa">
+                    <div class="carousel-caption p-3">
+                        <h2>DESIGN INTERIOR</h2>
+                        <p>Creăm interioare care îmbină confortul, eleganța și personalitatea fiecărui spațiu.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="carousel3.jpg" class="d-block w-100 carousel-img"
+                        alt="Imagine cu un living modern și minimalist">
+                    <div class="carousel-caption p-3">
+                        <h2>VIZIUNE ARHITECTURALĂ</h2>
+                        <p>Transformăm ideile în spații autentice, construite în jurul nevoilor oamenilor.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="carousel4.jpg" class="d-block w-100 carousel-img"
+                        alt="Imagine cu un design interior pentru o bucătărie modernă și luminoasă">
+                    <div class="carousel-caption p-3">
+                        <h2>ARMONIE ȘI CONFORT</h2>
+                        <p>Amenajări interioare atent concepute, unde texturile, culorile și lumina creează spații
+                            primitoare și echilibrate.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="carousel5.jpg" class="d-block w-100 carousel-img"
+                        alt="Imagine cu o schiță a unei case, desenată pe hârtie">
+                    <div class="carousel-caption p-3">
+                        <h2>CONCEPT & INOVAȚIE</h2>
+                        <p>Explorăm noi perspective asupra arhitecturii prin creativitate și soluții sustenabile.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#slider" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Imaginea anterioară</span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#slider" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Imaginea următoare</span>
+            </button>
+        </div>
+    </header>
+
+    <!--descriere de inceput-->
+    <section id="descriere" class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-9">
+
+                    <h2 class="display-5 mb-4 titlu-elegant">
+                        Spații create cu sens. Design construit în timp.
+                    </h2>
+
+                    <p class="lead mb-0">
+                        Arhitectura înseamnă mai mult decât forme și structuri.
+                        Înseamnă echilibru, lumină și emoție, transformate în
+                        spații care reflectă personalitatea celor care le locuiesc.
+                    </p>
+
+                    <p class="mt-3 mb-0">
+                        Prin M. Marin Architecture & Design, fiecare proiect
+                        pornește de la o idee și se dezvoltă într-o experiență
+                        unică, în care estetica se îmbină armonios cu
+                        funcționalitatea. De la concept arhitectural la design
+                        interior, fiecare detaliu este gândit cu atenție,
+                        pasiune și respect pentru spațiul înconjurător.
+                    </p>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--despre mine-->
+    <section id="despre-mine" class="py-5">
+        <div class="container">
+
+            <div class="mb-4">
+                <p class="small text-secondary fw-semibold mb-1">01 — DESPRE</p>
+                <h2 class="display-5 fw-medium">Despre mine</h2>
+                <div class="heading-line"></div>
+            </div>
+
+
+            <div class="row g-4 align-items-stretch">
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="h-100">
+                        <img src="imagine-despre.jpeg" class="img-fluid h-100 w-100 object-fit-cover"
+                            alt="Imagine cu mâini care fac o schiță pentru arhitectură">
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="despre-text h-100 d-flex flex-column justify-content-center p-3 fs-6">
+                        <p>Sunt Mihai Marin, arhitect pasionat de spații care spun povești. Cred în puterea designului
+                            de a îmbunătăți viața oamenilor și în frumusețea simplității.</p>
+
+                        <p>Cu o experiență de peste 9 ani în domeniu, creez proiecte personalizate, de la concept până
+                            la execuție, punând accent pe echilibrul dintre estetică, funcționalitate și
+                            sustenabilitate.</p>
+
+                        <p>Fiecare proiect reprezintă o oportunitate de a transforma o idee într-un spațiu autentic,
+                            adaptat personalității și nevoilor beneficiarului.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-12 col-sm-12">
+                    <div class="despre-text h-100 d-flex flex-column justify-content-center p-3 fs-6">
+                        <ul class="mb-0">
+                            <li>
+                                <h3>STUDII</h3>
+                                <p>Facultatea de Arhitectură și Urbanism UTCN</p>
+                            </li>
+                            <li>
+                                <h3>EXPERIENȚĂ</h3>
+                                <p>9+ ani în domeniu</p>
+                            </li>
+                            <li>
+                                <h3>COMPETENȚE</h3>
+                                <p>Proiectare, Design Interior, Randări 3D</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--proiecte-->
+
+    <section id="proiecte" class="py-5">
+        <div class="container">
+
+            <div class="mb-4">
+                <p class="small text-secondary fw-semibold mb-1">02 — PORTOFOLIU</p>
+                <h2 class="display-5 fw-medium">Proiecte selectate</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="accordion accordion-flush" id="accordionProiecte">
+
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#proiectUnu" aria-expanded="false" aria-controls="proiectUnu">
+                            <span class="me-3 text-secondary">01</span>
+                            <span>Baie modernă</span>
+                        </button>
+                    </h3>
+
+                    <div id="proiectUnu" class="accordion-collapse collapse" data-bs-parent="#accordionProiecte">
+
+                        <div class="accordion-body py-4">
+                            <div class="row align-items-center g-4">
+
+                                <div class="col-lg-5">
+                                    <img src="proiect-1.jpg" class="img-fluid w-100 proiect-imagine"
+                                        alt="Proiect de arhitectură Casa Verde">
+                                </div>
+
+                                <div class="col-lg-7">
+                                    <p class="small text-secondary fw-semibold">DESIGN INTERIOR · 2026</p>
+                                    <h3 class="h4 mb-3">Baie modernă — contrast și eleganță</h3>
+
+                                    <p>
+                                        Un spațiu contemporan în care contrastul dintre nuanțele de negru și crem
+                                        creează o atmosferă elegantă și echilibrată. Iluminatul ambiental cald adaugă
+                                        profunzime și intimitate, evidențiind texturile și finisajele atent alese.
+                                        Fiecare element contribuie la obținerea unui ambient rafinat, în care estetica
+                                        modernă se îmbină cu funcționalitatea.
+                                    </p>
+
+                                    <p class="mb-0">
+                                        <strong>Locație:</strong> București, România
+                                    </p>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#proiectDoi" aria-expanded="false" aria-controls="proiectDoi">
+                            <span class="me-3 text-secondary">02</span>
+                            <span>Hol modern</span>
+                        </button>
+                    </h2>
+
+                    <div id="proiectDoi" class="accordion-collapse collapse" data-bs-parent="#accordionProiecte">
+
+                        <div class="accordion-body py-4">
+                            <div class="row align-items-center g-4">
+
+                                <div class="col-lg-5">
+                                    <img src="proiect-2.jpg" class="img-fluid w-100 proiect-imagine"
+                                        alt="Proiect de locuință contemporană">
+                                </div>
+
+                                <div class="col-lg-7">
+                                    <p class="small text-secondary fw-semibold">DESIGN INTERIOR · 2026</p>
+                                    <h3 class="h4 mb-3">Hol modern - simplitate și rafinament</h3>
+
+                                    <p>
+                                        Un hol definit prin linii curate și o combinație armonioasă de alb și maro, care
+                                        oferă spațiului un caracter cald și contemporan. Tabloul decorativ devine un
+                                        punct de interes vizual, completând discret amenajarea. Jocul dintre culori,
+                                        texturi și proporții transformă zona de acces într-un spațiu primitor și
+                                        elegant.
+                                    </p>
+
+                                    <p class="mb-0">
+                                        <strong>Locație:</strong> Cluj-Napoca, România
+                                    </p>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#proiectTrei" aria-expanded="false" aria-controls="proiectTrei">
+                            <span class="me-3 text-secondary">03</span>
+                            <span>Dining room</span>
+                        </button>
+                    </h2>
+
+                    <div id="proiectTrei" class="accordion-collapse collapse" data-bs-parent="#accordionProiecte">
+
+                        <div class="accordion-body py-4">
+                            <div class="row align-items-center g-4">
+
+                                <div class="col-lg-5">
+                                    <img src="proiect-3.jpg" class="img-fluid w-100 proiect-imagine"
+                                        alt="Amenajare interioară modernă">
+                                </div>
+
+                                <div class="col-lg-7">
+                                    <p class="small text-secondary fw-semibold">DESIGN INTERIOR · 2024</p>
+                                    <h3 class="h4 mb-3">Dining room - naturalețe și echilibru</h3>
+
+                                    <p>
+                                        Acest spațiu de dining pune în valoare frumusețea materialelor naturale și
+                                        simplitatea designului contemporan. Nuanțele de alb și accentele din lemn
+                                        creează o atmosferă luminoasă și relaxantă, ideală pentru momentele petrecute
+                                        împreună. Mobilierul cu forme simple și detaliile atent integrate contribuie la
+                                        un ambient echilibrat și primitor.
+                                    </p>
+
+                                    <p class="mb-0">
+                                        <strong>Locație:</strong> Timișoara, România
+                                    </p>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#proiectPatru" aria-expanded="false" aria-controls="proiectPatru">
+                            <span class="me-3 text-secondary">04</span>
+                            <span>Bucătărie modernă</span>
+                        </button>
+                    </h2>
+
+                    <div id="proiectPatru" class="accordion-collapse collapse" data-bs-parent="#accordionProiecte">
+
+                        <div class="accordion-body py-4">
+                            <div class="row align-items-center g-4">
+
+                                <div class="col-lg-5">
+                                    <img src="proiect-4.jpg" class="img-fluid w-100 proiect-imagine"
+                                        alt="Bucătărie modernă cu spațiu de luat masa lângă o scară care duce la etaj.">
+                                </div>
+
+                                <div class="col-lg-7">
+                                    <p class="small text-secondary fw-semibold">DESIGN INTERIOR · 2023</p>
+                                    <h3 class="h4 mb-3">Bucătărie modernă - funcționalitate și stil</h3>
+
+                                    <p>
+                                        O bucătărie modernă concepută ca un spațiu multifuncțional, în care zona de
+                                        gătit se îmbină armonios cu locul destinat servirii mesei. Amenajarea urmărește
+                                        valorificarea spațiului prin soluții practice, mobilier contemporan și finisaje
+                                        atent alese. Rezultatul este un interior aerisit și funcțional, care păstrează
+                                        în același timp o estetică elegantă și un ambient confortabil.
+                                    </p>
+
+                                    <p class="mb-0">
+                                        <strong>Locație:</strong> Oradea, România
+                                    </p>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!--servicii-->
+
+    <section id="servicii" class="py-5">
+        <div class="container">
+
+            <div class="mb-4">
+                <p class="small text-secondary fw-semibold mb-1">03 — SERVICII</p>
+                <h2 class="display-5 fw-medium">Ce oferim?</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="row g-4 align-items-stretch">
+
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card h-100 shadow-sm">
+                        <img src="proiectare-arhitecturală.jpeg" class="card-img-top"
+                            alt="Proiect de arhitectură rezidențială">
+
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title">Proiectare arhitecturală</h3>
+                            <p class="card-text">
+                                Soluții moderne pentru proiecte rezidențiale și comerciale,
+                                concepute în funcție de nevoile și stilul fiecărui beneficiar.
+                            </p>
+
+                            <p class="fw-semibold mt-auto mb-2">25 €/m²</p>
+                            <span class="badge text-bg-success align-self-start">Disponibil</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card h-100 shadow-sm">
+                        <img src="design-interior.jpeg" class="card-img-top"
+                            alt="Design interior pentru o baie modernă">
+
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title">Design interior</h3>
+                            <p class="card-text">
+                                Amenajări personalizate care îmbină estetica,
+                                confortul și funcționalitatea, valorificând fiecare spațiu.
+                            </p>
+
+                            <p class="fw-semibold mt-auto mb-2">18 €/m²</p>
+                            <span class="badge text-bg-primary align-self-start">Popular</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card h-100 shadow-sm">
+                        <img src="randări-3d.jpeg" class="card-img-top" alt="Randare tridimensională a unei locuințe">
+
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title">Randări 3D</h3>
+                            <p class="card-text">
+                                Vizualizări tridimensionale realiste care permit
+                                explorarea proiectului înainte de realizarea acestuia.
+                            </p>
+
+                            <p class="fw-semibold mt-auto mb-2">150 €/proiect</p>
+                            <span class="badge text-bg-success align-self-start">Disponibil</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card h-100 shadow-sm">
+                        <img src="consultanță.jpeg" class="card-img-top"
+                            alt="Birou cu documente și materiale de lucru">
+
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title">Consultanță</h3>
+                            <p class="card-text">
+                                Sfaturi și îndrumare profesională pentru alegerea
+                                soluțiilor arhitecturale, materialelor și direcției de design.
+                            </p>
+
+                            <p class="fw-semibold mt-auto mb-2">80 €/ședință</p>
+                            <span class="badge text-bg-warning">Programare</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--proces-->
+    <section id="proces" class="py-5 bg-light">
+        <div class="container">
+
+            <div class="mb-5">
+                <p class="small text-secondary fw-semibold mb-1">04 — PROCESUL DE CREAȚIE</p>
+                <h2 class="display-5 fw-medium">De la idee la spațiu</h2>
+                <div class="heading-line"></div>
+                <p class="mt-3 text-secondary">
+                    Fiecare proiect parcurge un proces atent structurat,
+                    în care creativitatea și funcționalitatea se completează
+                    pentru a transforma ideile în spații autentice.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="proces-card h-100 p-4">
+                        <span class="proces-numar">01</span>
+                        <h3 class="h5 mt-4">Consultare și concept</h3>
+                        <p class="mb-0">
+                            Identificarea nevoilor beneficiarului și
+                            stabilirea direcției creative a proiectului.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="proces-card h-100 p-4">
+                        <span class="proces-numar">02</span>
+                        <h3 class="h5 mt-4">Planificare și proiectare</h3>
+                        <p class="mb-0">
+                            Dezvoltarea ideilor prin schițe, planuri
+                            și soluții arhitecturale personalizate.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="proces-card h-100 p-4">
+                        <span class="proces-numar">03</span>
+                        <h3 class="h5 mt-4">Materiale și vizualizare</h3>
+                        <p class="mb-0">
+                            Alegerea finisajelor, culorilor și
+                            materialelor, completată de randări 3D.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="proces-card h-100 p-4">
+                        <span class="proces-numar">04</span>
+                        <h3 class="h5 mt-4">Implementare și rezultat</h3>
+                        <p class="mb-0">
+                            Transformarea conceptului într-un spațiu
+                            final, echilibrat și funcțional.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-site py-5">
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-lg-5 col-md-6">
+                    <h3 class="footer-logo mb-3">M. MARIN</h3>
+                    <p class="footer-subtitle">ARCHITECTURE & DESIGN</p>
+
+                    <p class="footer-text mt-3">
+                        Creăm spații autentice, în care estetica,
+                        funcționalitatea și atenția pentru detalii
+                        se întâlnesc armonios.
+                    </p>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="footer-heading mb-3">Contact</h4>
+
+                    <p class="footer-text">
+                        <i class="bi bi-envelope me-2"></i>
+                        <a href="mailto:m.marin_architecture@gmail.ro">
+                            m.marin_architecture@gmail.ro
+                        </a>
+                    </p>
+
+                    <p class="footer-text">
+                        <i class="bi bi-telephone me-2"></i>
+                        <a href="tel:+40745369004">
+                            +40 745 369 004
+                        </a>
+                    </p>
+
+                    <p class="footer-text">
+                        <i class="bi bi-geo-alt me-2"></i>
+                        Oradea, România
+                    </p>
+                </div>
+
+                <div class="col-lg-3 col-md-12">
+                    <h4 class="footer-heading mb-3">Urmărește-mă</h4>
+
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"
+                            aria-label="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+
+                        <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer"
+                            aria-label="Pinterest">
+                            <i class="bi bi-pinterest"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <hr class="footer-line my-4">
+
+            <div class="d-flex flex-column flex-md-row
+                    justify-content-between align-items-center gap-2">
+
+                <p class="footer-text mb-0">
+                    © 2026 M. Marin Architecture & Design.
+                    Toate drepturile rezervate.
+                </p>
+
+            </div>
+
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+
+</html>
